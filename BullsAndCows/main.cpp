@@ -1,4 +1,4 @@
-#include "bullsandcows.h"
+#include "bullsandcows_window.h"
 
 #include <QApplication>
 
